@@ -1,0 +1,2 @@
+# QuotexAIFloatingAnalyzer
+Trading ai bot 
